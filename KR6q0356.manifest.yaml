@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0356_000.yaml, hash: 'sha256:159e36e5eb11669ec8df0b7218ef29b0f40280ab09bffa9cba2eac1d145bd01d'}
+  - {seq: 0, filename: KR6q0356_000.yaml, hash: 'sha256:b2cd5c64ccd9325fde65c50fbbc6c0e8c5fd598da445583d7a8822d8969cb791'}
   - {seq: 1, filename: KR6q0356_001.yaml, hash: 'sha256:fc5ea09d4e7f3902059f7f4911cb29812b78b7739f49f6a89271efc68c1815eb'}
   - {seq: 2, filename: KR6q0356_002.yaml, hash: 'sha256:3217e20dae33fd471d6498af0fbc5943b6f005acd4de193a0e5056e0b0269465'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0356_000.markers.yaml, hash: 'sha256:0d5ed19cfb818d295f77cefc1bccb2f7ab0ce3328ce891ad756191f68bfec9b4'}
+  - {seq: 0, role: markers, filename: assets/KR6q0356_000.markers.yaml, hash: 'sha256:9a8eb6de36ccadaf42e169641c92410de797bf9c04d8abf2a9c49b2ec0bddc25'}
   - {seq: 1, role: markers, filename: assets/KR6q0356_001.markers.yaml, hash: 'sha256:76139eb4fe2475811471d02cb89976b49790b91ecc110008f4996c3281dc0f85'}
   - {seq: 2, role: markers, filename: assets/KR6q0356_002.markers.yaml, hash: 'sha256:11e70f2dc1d224e359a32c94a40824461d002bf5a14676b6814f4901bdc918e7'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0356_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1423-A 舒州投子青禪師語錄序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0356_X_000-mulu-2
     span:
-    - front
+    - body
     - 210
     - 210
   label: 投子青和尚語錄目錄
@@ -819,7 +819,7 @@ table_of_contents:
   label: No. 1423-E
   type: mulu
   level: 1
-hash: sha256:b697835eefa5bc24ad583546b4a2feea992c8e018d8f925ad0bf987bc125d8a2
+hash: sha256:e72a3d0c9a0a55e946f1f8a3c375f252818d7cf70c8e8fc804d90927532ba9e4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
